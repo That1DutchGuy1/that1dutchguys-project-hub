@@ -1,0 +1,72 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is a stupid web portal that links all of my different projects together on one stupid GeoCities style page lol">
+    <title>That1DutchGuy's Project Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="./assets/favicons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicons/android-chrome-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/favicons/android-chrome-512x512.png">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <p class="welcome-banner">★ &nbsp; WELCOME TO MY CORNER OF THE WEB &nbsp; ★</p>
+            <h1 class="title">That1DutchGuy's Project Hub</h1>
+            <p class="intro">A collection of shit I've made on the information superhighway!</p>
+        </header>
+
+        <hr class="rainbow-rule">
+<!-- Project cards are inserted by script.js -->
+        <main>
+            <h2 class="section-title"><span aria-hidden="true">✦</span> My Projects <span aria-hidden="true">✦</span></h2>
+            <section id="projects" class="projects-grid" aria-label="Projects"></section>
+            <nav class="project-pagination" id="project-pagination" aria-label="Project pages">
+                <button class="page-button" id="previous-page" type="button" aria-label="Previous page">◀ PREVIOUS</button>
+                <span class="page-status" id="page-status" aria-live="polite">PAGE 1 OF 1</span>
+                <button class="page-button" id="next-page" type="button" aria-label="Next page">NEXT ▶</button>
+            </nav>
+        </main>
+    </div>
+
+    <footer class="construction-footer">
+        <div class="marquee" aria-label="Webmaster announcements">
+            <div class="marquee-track">
+                <p id="marquee-message" class="marquee-message">★ Welcome to my little corner of the web! ★</p>
+            </div>
+        </div>
+        <div class="construction-banner" role="img" aria-label="Under construction">
+            <span class="construction-warning" aria-hidden="true">⚠</span>
+            <div class="construction-sign">
+                <strong class="construction-title">UNDER CONSTRUCTION</strong>
+                <span class="construction-subtitle">PLEASE PARDON THE DIGITAL DUST!</span>
+            </div>
+            <span class="construction-warning" aria-hidden="true">⚠</span>
+        </div>
+    </footer>
+
+    <div class="retro-scrollbar" id="retro-scrollbar" role="group" aria-label="Page scrollbar">
+        <button class="retro-scroll-button" id="scroll-up" type="button" aria-label="Scroll up">▲</button>
+        <div class="retro-scroll-track" id="scroll-track">
+            <div
+                class="retro-scroll-thumb"
+                id="scroll-thumb"
+                role="scrollbar"
+                aria-label="Page scroll position"
+                aria-orientation="vertical"
+                aria-valuemin="0"
+                aria-valuemax="0"
+                aria-valuenow="0"
+                tabindex="0"
+            ></div>
+        </div>
+        <button class="retro-scroll-button" id="scroll-down" type="button" aria-label="Scroll down">▼</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
